@@ -4,6 +4,9 @@
 A professional Django REST Framework-based Library Management System with a beautiful, responsive web interface for managing books.
 
 ---
+<img width="1533" height="787" alt="WhatsApp Image 2026-05-18 at 10 48 09 AM" src="https://github.com/user-attachments/assets/b2bc1b71-2164-47d9-8789-9dd6635bd349" />
+
+
 
 ## 🌐 What is an API?
 
